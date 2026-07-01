@@ -1,0 +1,6 @@
+{
+  "name": "Presupuesto Personal",
+  "description": "Aplicación para gestionar tu presupuesto personal, ingresos y gastos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
